@@ -1,4 +1,4 @@
-# ИДЗ №5 ЛЕЖИТ В ПАПКЕ [[seminars/IHW_5/README.md]]
+# ИДЗ №5 ЛЕЖИТ В ПАПКЕ [seminars/IHW_5]
 
 
 
